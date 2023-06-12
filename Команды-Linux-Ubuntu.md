@@ -16,3 +16,8 @@
 
 * **blastn -task megablast -query trna.fa -subject pum.fa -outfmt 6 -out 20** — запуск blast, берутся файлы с trna.fa и pum.fa, табличный формат 6, название выходного файла 10 
 
+**### # HMM**
+
+* **muscle -in '/PATH_TO_FILE/2domain.fa's -out 2domain.afa** — используем программу MUSCLE, чтобы получить вначале из файла fasta файл afa, а затем sto (Stockholm format), из которого можно делать HMM профиль
+* **esl-reformat stockholm 2domain.afa > 2domain.sto**
+* **hmmbuild 2domain.hmm '/PATH_TO_FILE/2domain.sto'**
