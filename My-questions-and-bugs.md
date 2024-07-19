@@ -9,4 +9,4 @@
 Error message: ValueError: all the input arrays must have same number of dimensions, but the array at index 0 has 1 dimension(s) and the array at index 1 has 2 dimension(s)
 
 Use shape method, check matrix dimensions by doing: print(x.shape, type(x))
-Change shape accordingly to result above.
+Change shape accordingly to the result.
