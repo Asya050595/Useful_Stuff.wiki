@@ -1,0 +1,1 @@
+Here are collected some bugs and tasks I had difficulty dealing with. There is also a reference page for Linux commands.  
