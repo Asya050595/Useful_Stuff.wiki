@@ -1,0 +1,1 @@
+Here are collected some bugs and questions I had difficulties with. There are also some reference Linux command lines.
