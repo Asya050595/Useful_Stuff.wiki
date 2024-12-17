@@ -1,4 +1,4 @@
-**Spliced Transcripts Alignment to a Reference (STAR)** is a fast RNA-seq read mapper, with s**upport for splice-junction and fusion read detection**. STAR is an aligner designed to specifically address many of the challenges of RNA-seq data mapping using a strategy to account for spliced alignments.
+**Spliced Transcripts Alignment to a Reference (STAR)** is a fast RNA-seq read mapper, with **support for splice-junction and fusion read detection**. STAR is an aligner designed to specifically address many of the challenges of RNA-seq data mapping using a strategy to account for spliced alignments.
 
 STAR aligns reads by finding the **Maximal Mappable Prefix (MMP)** hits between reads (or read pairs) and the genome, using a **Suffix Array index**. Different parts of a read can be mapped to different genomic positions, corresponding to splicing or RNA-fusions. The genome index includes known splice-junctions from annotated gene models, allowing for sensitive detection of spliced reads. **STAR performs local alignment**, automatically soft clipping ends of reads with high mismatches.
 
@@ -33,5 +33,5 @@ Then the seeds are stitched together based on the best alignment for the read (s
 ![image](https://github.com/user-attachments/assets/75c6cbf4-477d-4898-bea0-f7d241c50089)
 
 Literature:
-1) https://hbctraining.github.io/Intro-to-rnaseq-hpc-O2/lessons/03_alignment.html
-2)https://support.illumina.com/help/BS_App_RNASeq_Alignment_OLH_1000000006112/Content/Source/Informatics/STAR_RNAseq.htm#:~:text=STAR%20performs%20local%20alignment%2C%20automatically,reads%20than%20other%20aligner%20methods.
+https://hbctraining.github.io/Intro-to-rnaseq-hpc-O2/lessons/03_alignment.html
+https://support.illumina.com/help/BS_App_RNASeq_Alignment_OLH_1000000006112/Content/Source/Informatics/STAR_RNAseq.htm#:~:text=STAR%20performs%20local%20alignment%2C%20automatically,reads%20than%20other%20aligner%20methods.
