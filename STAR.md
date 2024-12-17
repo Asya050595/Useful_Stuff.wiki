@@ -3,8 +3,8 @@
 STAR aligns reads by finding the **Maximal Mappable Prefix (MMP)** hits between reads (or read pairs) and the genome, using a **Suffix Array index**. Different parts of a read can be mapped to different genomic positions, corresponding to splicing or RNA-fusions. The genome index includes known splice-junctions from annotated gene models, allowing for sensitive detection of spliced reads. **STAR performs local alignment**, automatically soft clipping ends of reads with high mismatches.
 
 STAR is shown to have high accuracy and outperforms other aligners by more than a factor of 50 in mapping speed, but it is memory intensive. The algorithm achieves this highly efficient mapping by performing a two-step process:
-    1. Seed searching
-    2. Clustering, stitching, and scoring
+1. 1. 1. Seed searching
+1. 1. 1. Clustering, stitching, and scoring
 
 **Seed searching**
 For every read that STAR aligns, STAR will search for the longest sequence that exactly matches one or more locations on the reference genome. These longest matching sequences are called the Maximal Mappable Prefixes (MMPs).
